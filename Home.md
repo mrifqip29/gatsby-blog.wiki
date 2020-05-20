@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="Images\LOGO SCB WEB.png">
-    <img alt="logo" src="Images\LOGO SCB WEB.png" width="60" />
+  <a href="https://i.ibb.co/BPMJqbh/LOGO-SCB-WEB.png">
+    <img alt="logo" src="https://i.ibb.co/BPMJqbh/LOGO-SCB-WEB.png" width="60" />
   </a>
 </p>
 <h1 align="center">

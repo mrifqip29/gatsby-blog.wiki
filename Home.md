@@ -4,7 +4,7 @@
   </a>
 </p>
 <h1 align="center">
-  Gatsby's hello-world starter
+  WEB HUMAS dan Single Sign On
 </h1>
 
 Kami mengerjakan 2 jenis sistem berbeda yang pertama adalah website humas dan Single Sign On.

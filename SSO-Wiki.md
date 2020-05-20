@@ -73,45 +73,8 @@ This text you see here is *actually* written in Markdown! To get a feel for Mark
 Dalam mengembangkan website humas cendekia kami menggunakan dan membutuhkan 
 
 * [Node JS] - Untuk NPM
-* [React] - JS library untuk User Interface
-* [Gatsby] - Static site generator untuk React
-* [Contentful] - graphql API Content Management System
-* [Netlify] - Hosting
-
-
-
-### Local Installation
-
-Web ini membutuhkan [Node.js](https://nodejs.org/) untuk dapat berjalan.
-
-Install Dependencies kemudian 
-
-```sh
-$ cd gatsby-blog
-$ checkout scb-web
-$ npm install 
-```
-
-Buat file `.env.development` pada `root`. Isi dengan production environments...
-
-```sh
-GATSBY_GRAPHQL_IDE=playground
-CONTENTFUL_SPACE_ID=n2o2oyh78lcv
-CONTENTFUL_ACCESS_TOKEN=yNw9k6la9B3Q06h04menoajN6zNllx-ifEK1E8Ia5GU
-```
-
-Kemudian Jalankan aplikasi dengan 
-
-```sh
-$ npm run develop
-```
-
-Buka `localhost:*assignedport*` umumnya `localhost:8000`
-
-### Hosting
-
-Aplikasi ini menggunakan layanan cloud computing untuk hosting bernama *Netlify*. *Netlify* menyediakan layanan continous integration dan deployment pipeline yang memungkinkan  
-
+* [Redis] - Untuk database session
+* [MongoDB] - Untuk database user
 
 ### Project Resources
 

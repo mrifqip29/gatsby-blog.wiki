@@ -1,21 +1,27 @@
-# Web Humas dan Single Sign On
+<p align="center">
+  <a href="https://i.ibb.co/BPMJqbh/LOGO-SCB-WEB.png">
+    <img alt="logo" src="https://i.ibb.co/BPMJqbh/LOGO-SCB-WEB.png" />
+  </a>
+</p>
+<h1 align="center">
+  WEB HUMAS dan Single Sign On
+</h1>
 
-Kami mengerjakan 2 jenis sistem berbeda yang pertama adalah website humas dan Single Sign On.
-
-### Website Humas
+### Single Sign On
 
 Deskripsi :
 
-> Website humas adalah website yang diakses oleh pengguna umum untuk mengetahui profil sekolah cendekia baznas, kabar terkini mengenai sekolah, informasi umum mengenai sekolah dan informasi-informasi lain yang menjadi identitas sekolah cendekia baznas. 
+> SSO adalah portal terpadu autentikasi untuk seluruh sistem dibawah enterprise cendekiabaznas.sch.id 
 
 
 ### Ruang Lingkup Pengembangan
-  - Melakukan Requirement Analysis dan Design Sistem
-  - Merancang Prototipe Desain
-  - Pengembangan Antar Muka Sistem beserta seluruh komponen dan laman
-  - Menyambungkan View dengan Model melewati penggunaan Graphql API
-  - Merancang skema database
-  - Deployment di Gatsby Cloud dan Netlify. Hanya berlaku sementara kalau masih menggunakan fitur incremental building. Selanjutnya harus manual build message dari developer
+
+- Membuat JWT Token Generator
+- Membut Skema DB di mongoDB dan Membuat db session di redis
+- Membuat REST API untuk seluruh operasi autentikasi
+- Membuat Broker Management service, dengan interface
+- Deployment 
+
 
 #### Usecase Diagram
 
